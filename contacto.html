@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - I.E. Felipe Santiago Estenós</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- link conecta esta pagina con el archivo styles.css -->
+</head>
+
+<body>
+
+  <header>
+    <img src="escudo.png" alt="Escudo del colegio">
+    <h1>I.E. Felipe Santiago Estenós - Chaclacayo</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="sobre-el-colegio.html">Sobre el colegio</a>
+    <a href="actividades.html">Actividades</a>
+    <a href="galeria.html">Galería</a>
+    <a href="contacto.html" class="activo">Contacto</a>
+  </nav>
+
+  <main>
+
+    <h2>Contáctanos</h2>
+    <div class="caja">
+      <p>Ubicación: Av. La Ladera, Chaclacayo, Lima.</p>
+    </div>
+
+    <!-- onsubmit ejecuta este codigo cuando se envia el formulario -->
+    <!-- return false evita que la pagina se recargue, solo para la demo -->
+    <form onsubmit="alert('Gracias por tu mensaje, ' + document.getElementById('nombre').value); return false;">
+
+      <label for="nombre">Nombre:</label>
+      <!-- for="nombre" conecta este label con el input de abajo -->
+      <input type="text" id="nombre" name="nombre" required>
+      <!-- required obliga a llenar el campo antes de enviar -->
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" required>
+      <!-- type="email" valida que tenga formato de correo -->
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+      <!-- rows="5" define cuantas lineas de alto tiene la caja de texto -->
+
+      <button type="submit">Enviar mensaje</button>
+      <!-- type="submit" hace que este boton envie el formulario -->
+
+    </form>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Proyecto Final - I.E. Felipe Santiago Estenós</p>
+  </footer>
+
+</body>
+</html>

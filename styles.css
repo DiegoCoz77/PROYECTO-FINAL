@@ -1,0 +1,231 @@
+/* styles.css: hoja de estilos compartida por las 5 paginas del sitio */
+/* Se enlaza con <link rel="stylesheet" href="styles.css"> en cada archivo html */
+
+* {
+  margin: 0;
+  /* quita el espacio en blanco que el navegador pone por defecto */
+  padding: 0;
+  /* quita el relleno interno que el navegador pone por defecto */
+  box-sizing: border-box;
+  /* el padding no agranda el ancho de las cajas */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  /* tipo de letra de toda la pagina */
+  background-color: #f2f6fa;
+  /* fondo celeste muy claro */
+  color: #1c3d5a;
+  /* color del texto, azul oscuro */
+  line-height: 1.6;
+  /* espacio entre lineas de texto */
+}
+
+/* ---------- Encabezado (igual en las 5 paginas) ---------- */
+
+header {
+  background-color: #1c3d5a;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  /* centra el escudo y el titulo */
+}
+
+header img {
+  height: 60px;
+  /* tamaño fijo del escudo */
+}
+
+/* ---------- Menu de navegacion (igual en las 5 paginas) ---------- */
+
+nav {
+  background-color: #4a8fc7;
+  text-align: center;
+}
+
+nav a {
+  display: inline-block;
+  padding: 14px 18px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: #1c3d5a;
+}
+
+nav a.activo {
+  background-color: #1c3d5a;
+}
+
+/* ---------- Contenido principal ---------- */
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+h2 {
+  color: #1c3d5a;
+  margin-top: 25px;
+  margin-bottom: 12px;
+}
+
+.caja {
+  background-color: white;
+  border-left: 5px solid #4a8fc7;
+  padding: 18px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+/* ---------- Pie de pagina ---------- */
+
+footer {
+  background-color: #1c3d5a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* ---------- Pagina de Inicio ---------- */
+
+.hero {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.hero img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 8px;
+}
+
+/* ---------- Pagina Sobre el colegio (tabla) ---------- */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  margin-bottom: 20px;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+th, td {
+  border: 1px solid #cfd8e3;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+th {
+  background-color: #4a8fc7;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #eef4fa;
+}
+
+/* ---------- Pagina Actividades (lista) ---------- */
+
+ul {
+  list-style: none;
+  background-color: white;
+  border-radius: 6px;
+}
+
+li {
+  padding: 16px 18px;
+  border-bottom: 1px solid #e0e8f0;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+li:hover {
+  background-color: #eef4fa;
+}
+
+li strong {
+  color: #4a8fc7;
+}
+
+/* ---------- Pagina Galeria (fotos, video, audio) ---------- */
+
+.foto {
+  background-color: white;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.foto img {
+  width: 100%;
+  display: block;
+}
+
+.foto p {
+  padding: 10px;
+  text-align: center;
+  font-size: 0.9em;
+}
+
+iframe, video {
+  /* el video (iframe de YouTube o video local) */
+  width: 100%;
+  height: 400px;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+audio {
+  width: 100%;
+  /* el reproductor de audio ocupa todo el ancho disponible */
+}
+
+/* ---------- Pagina Contacto (formulario) ---------- */
+
+form {
+  background-color: white;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #cfd8e3;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+button {
+  background-color: #4a8fc7;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1c3d5a;
+}

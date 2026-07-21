@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- Le decimos al navegador que este documento usa HTML5 -->
+<html lang="es">
+<!-- lang="es" indica que el contenido esta en español -->
+
+<head>
+  <!-- Aqui va la configuracion de la pagina, no lo que se ve -->
+  <meta charset="UTF-8">
+  <!-- UTF-8 permite usar tildes y la ñ sin problemas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Esto hace que la pagina se vea bien en celulares -->
+  <title>Inicio - I.E. Felipe Santiago Estenós</title>
+  <!-- Este texto aparece en la pestaña del navegador -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- link conecta esta pagina con el archivo styles.css -->
+</head>
+
+<body>
+  <!-- Aqui empieza todo lo que SI se ve en la pagina -->
+
+  <header>
+    <!-- Cabecera con el escudo del colegio y el titulo -->
+    <img src="escudo.png" alt="Escudo del colegio">
+    <!-- alt es el texto que aparece si la imagen no carga -->
+    <h1>I.E. Felipe Santiago Estenós - Chaclacayo</h1>
+  </header>
+
+  <nav>
+    <!-- Menu de navegacion, igual en las 5 paginas -->
+    <a href="index.html" class="activo">Inicio</a>
+    <!-- class="activo" marca que estamos en esta pagina -->
+    <a href="sobre-el-colegio.html">Sobre el colegio</a>
+    <a href="actividades.html">Actividades</a>
+    <a href="galeria.html">Galería</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <main>
+    <!-- Contenido principal de la pagina de Inicio -->
+
+    <div class="hero">
+      <!-- Seccion de bienvenida con foto grande -->
+      <img src="fachada.jpg" alt="Fachada del colegio">
+      <h2>Formando estudiantes con valores desde 1964</h2>
+    </div>
+
+    <div class="caja">
+      <!-- Primer bloque de texto explicativo -->
+      <p>La Institución Educativa <strong>Felipe Santiago Estenós</strong> es un colegio público
+      ubicado en el distrito de Chaclacayo, Lima, que brinda educación en los niveles de Primaria
+      y Secundaria. A lo largo de los años hemos formado a cientos de estudiantes, fomentando la
+      disciplina, el deporte y la participación en actividades culturales.</p>
+    </div>
+
+    <div class="caja">
+      <!-- Segundo bloque, indica como navegar -->
+      <p>Te invitamos a conocer más sobre nuestra historia, nuestras actividades formativas y
+      nuestra galería multimedia a través del menú de arriba.</p>
+    </div>
+  </main>
+
+  <footer>
+    <!-- Pie de pagina, igual en las 5 paginas -->
+    <p>&copy; 2026 I.E. Felipe Santiago Estenós - Chaclacayo</p>
+  </footer>
+</body>
+</html>

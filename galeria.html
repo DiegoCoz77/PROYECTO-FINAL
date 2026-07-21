@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería - I.E. Felipe Santiago Estenós</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- link conecta esta pagina con el archivo styles.css -->
+</head>
+
+<body>
+
+  <header>
+    <img src="escudo.png" alt="Escudo del colegio">
+    <h1>I.E. Felipe Santiago Estenós - Chaclacayo</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="sobre-el-colegio.html">Sobre el colegio</a>
+    <a href="actividades.html">Actividades</a>
+    <a href="galeria.html" class="activo">Galería</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <main>
+
+    <h2>Fotos</h2>
+    <div class="foto">
+      <!-- primera foto: la fachada -->
+      <img src="fachada.jpg" alt="Fachada del colegio">
+      <p>Fachada e infraestructura del colegio</p>
+    </div>
+    <div class="foto">
+      <!-- segunda foto: la banda -->
+      <img src="banda.jpg" alt="Banda del colegio en desfile">
+      <p>Banda escolar durante un desfile</p>
+    </div>
+
+    <h2>Video</h2>
+    <div class="caja">
+      <p>Presentación de la escolta del colegio en un desfile en Chaclacayo:</p>
+    </div>
+    <!-- video muestra el archivo colegio.mp4 guardado en la carpeta video -->
+    <!-- controls agrega los botones de play, pausa y volumen -->
+    <video controls src="video/colegio1.mp4">
+      Tu navegador no soporta video.
+    </video>
+
+    <h2>Audio</h2>
+    <div class="caja">
+      <p>Himno del colegio Felipe Santiago Estenós:</p>
+    </div>
+    <!-- audio muestra el archivo himno.mp3 guardado en la carpeta audio -->
+    <audio controls src="audio/himno1.mp3">
+      Tu navegador no soporta audio.
+    </audio>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Proyecto Final - I.E. Felipe Santiago Estenós</p>
+  </footer>
+
+</body>
+</html>
